@@ -68,9 +68,9 @@ Explanation: The sum of all subarray ranges of nums is 59.
 ## Solution
 
 **Language:** Python  
-**Runtime:** 2513 ms (beats 5.34%)  
-**Memory:** 12.4 MB (beats 41.98%)  
-**Submitted:** 2026-12-21T15:17:13.800Z  
+**Runtime:** 2497 ms (beats 5.34%)  
+**Memory:** 12 MB (beats 93.89%)  
+**Submitted:** 2026-12-21T15:36:09.852Z  
 
 ```py
 class Solution(object):
