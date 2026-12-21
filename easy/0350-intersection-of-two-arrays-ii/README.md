@@ -45,9 +45,9 @@ Explanation: [9,4] is also accepted.
 ## Solution
 
 **Language:** Python  
-**Runtime:** 1 ms (beats 87.33%)  
-**Memory:** 12.1 MB (beats 85.10%)  
-**Submitted:** 2026-12-21T16:15:41.669Z  
+**Runtime:** 2 ms (beats 66.95%)  
+**Memory:** 12.2 MB (beats 85.10%)  
+**Submitted:** 2026-12-21T16:27:59.818Z  
 
 ```py
 class Solution(object):
@@ -62,7 +62,7 @@ class Solution(object):
         for num in nums1:
             freq[num] = freq.get(num,0) + 1
         for num in nums2:
-            if freq.get(num) > 0:
+            if freq.get(num,0) > 0:
                 res.append(num)
                 freq[num] -= 1
         return res
